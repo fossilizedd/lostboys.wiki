@@ -12,14 +12,17 @@ Focus on character development
 Have some team play
 
 Part 2 Creating the guild
-Focus on building the best team
+
+Focus on building the best team. Recruiting characters for the guild etc.
 
 Part 3 Rebel
 
-Focus on iron manning. Meaning not losing/survival is big here.
+Focus on iron manning. Meaning not losing/survival is big here. Guilds relationship internally matters here.
 
 Part 4 Loss and new
-Focus on large scale strategy
+
+Focus on large scale strategy. Guilds relationship with the outside world matters here.
+
 
 Combat
 
