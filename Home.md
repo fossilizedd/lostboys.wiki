@@ -15,7 +15,8 @@ Part 2 Creating the guild
 Focus on building the best team
 
 Part 3 Rebel
-Focus on iron manning 
+
+Focus on iron manning. Meaning not losing/survival is big here.
 
 Part 4 Loss and new
 Focus on large scale strategy
