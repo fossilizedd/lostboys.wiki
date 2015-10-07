@@ -1,8 +1,8 @@
 Real Life Names
 Antonin Scalia (Chief Justice, if you say it really fast its a tricky and fascinating name)
--Red Cloud (Sioux War leader)
--Tiger Lily (from Peter Pan)
--Kevin Durant
+- Red Cloud (Sioux War leader)
+- Tiger Lily (from Peter Pan)
+- Kevin Durant
 
 Either Names
 -Agrael
