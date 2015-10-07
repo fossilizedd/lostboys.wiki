@@ -5,36 +5,36 @@ Antonin Scalia (Chief Justice, if you say it really fast its a tricky and fascin
 - Kevin Durant
 
 Either Names
--Agrael
--Amistad
--Dacia
--Fabian
--Hadrian
--Hannibal
--Heaton
--Iscariot
--Jade
--Juster from Norton Juster
--Law
--Luca
--Hannibal
--Pisces
--Rhys
--Tiberius
--Trafalgar
--Trajan
--Vincent
+- Agrael
+- Amistad
+- Dacia
+- Fabian
+- Hadrian
+- Hannibal
+- Heaton
+- Iscariot
+- Jade
+- Juster from Norton Juster
+- Law
+- Luca
+- Hannibal
+- Pisces
+- Rhys
+- Tiberius
+- Trafalgar
+- Trajan
+- Vincent
 
 First Names
--Antonin
--Dante
--Lysander
--Ren
--Welkin
--Deneb
--Sey
+- Antonin
+- Dante
+- Lysander
+- Ren
+- Welkin
+- Deneb
+- Sey
 
 Last Names
--Dantes
--Mallory
--Ozbolt
+- Dantes
+- Mallory
+- Ozbolt
