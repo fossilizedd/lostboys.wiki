@@ -3,7 +3,13 @@
 ### NPC Information
 Throughout the game, players get tested on information gleaned from reading lore 
 
+## Combat
+
+
 ## Guild Mechanics
+
+### Guild Economics
+Guilds are the core structure of society in the game. Guilds are a source for a city's security, military, social and economic means.
 
 ### Carnages
 Guilds compete in the Carnage over a season in a game. 
